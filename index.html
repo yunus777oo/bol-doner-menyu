@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b3201a">
+  <meta name="description" content="Bol Dönər, Kijəbə. Çörəkdə, lavaşda və basdırma dönər, kartof qızartması və içkilər. Menyudan seçin, sifarişi ofisianta göstərin və ya WhatsApp-da göndərin.">
+  <title>Bol Dönər | Kijəbə</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="#" class="brand" aria-label="Bol Dönər ana səhifə"><img src="assets/brand-white.jpg" alt="Bol Dönər" width="1003" height="665"></a>
+      <nav class="top-nav" aria-label="Əsas naviqasiya">
+        <a href="#menyu">Menyu</a>
+        <a href="#unvan">Ünvan</a>
+        <a href="tel:+994515621460" class="top-phone">051 562 14 60</a>
+      </nav>
+      <button class="button cart-button" id="open-cart" type="button" aria-controls="cart"><span class="bag" aria-hidden="true"></span> Seçimim <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>Bol</span> <span>Dönər</span></h1>
+          <p class="hero-lede">Çörəkdə, lavaşda və basdırma dönər. Yanında qızarmış kartof, sərin ayran və dəmlənmiş çay.</p>
+          <div class="hero-actions">
+            <a class="button mustard" href="#menyu">Menyunu aç</a>
+            <a class="button ghost" href="tel:+994515621460">Zəng et</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/doner.webp" alt="Kağıza bükülmüş çörəkdə dönər, göyərti və soğanla" width="1024" height="768" fetchpriority="high">
+          <figcaption class="sticker"><strong>2,00 AZN</strong><span>çörəkdə dönər</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="howto wrap" aria-labelledby="howto-title">
+      <h2 id="howto-title">Masadan sifariş üç addımdır</h2>
+      <ol class="steps">
+        <li><h3>Menyudan seçin</h3><p>Məhsulun yanındakı + düyməsinə toxunun. Seçiminiz bu telefonda yadda qalır.</p></li>
+        <li><h3>Ofisianta göstərin</h3><p>Seçimim bölməsində “Sifarişi göstər” düyməsi hazır sifariş şəklini açır.</p></li>
+        <li><h3>Saxlayın və ya göndərin</h3><p>Şəkli telefona yazın və ya sifarişi bir toxunuşla WhatsApp-da paylaşın.</p></li>
+      </ol>
+    </section>
+
+    <section id="menyu" class="wrap menu-section" aria-labelledby="menu-title">
+      <div class="section-head">
+        <h2 id="menu-title">Menyu</h2>
+        <div id="filters" class="filters" role="group" aria-label="Menyu kateqoriyaları">
+          <button class="filter" type="button" data-filter="food" aria-pressed="true" aria-controls="foods">Yeməklər</button>
+          <button class="filter" type="button" data-filter="drink" aria-pressed="false" aria-controls="drinks">İçkilər</button>
+        </div>
+      </div>
+      <div id="menu-items"><section class="menu-group" id="foods" data-group="food"><h3>Yeməklər</h3><div class="items"><article class="product" data-id="bread" data-price="200">
+  <div class="product-photo"><img src="assets/bread.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Çörəkdə</h4><p class="ingredients">Dönər əti, çörək</p><span class="price">2,00 AZN</span></div>
+    <div class="card-stepper" data-stepper="bread" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Çörəkdə sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Çörəkdə seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="lavash" data-price="250">
+  <div class="product-photo"><img src="assets/lavash.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Lavaşda</h4><p class="ingredients">Dönər əti, nazik lavaş</p><span class="price">2,50 AZN</span></div>
+    <div class="card-stepper" data-stepper="lavash" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Lavaşda sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Lavaşda seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="basdirma" data-price="270">
+  <div class="product-photo"><img src="assets/basdirma.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Basdırma</h4><p class="ingredients">Dönər əti, basdırma üsulu ilə hazırlanır</p><span class="price">2,70 AZN</span></div>
+    <div class="card-stepper" data-stepper="basdirma" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Basdırma sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Basdırma seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="fries" data-price="150"><div class="product-photo"><img src="assets/fries.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Kartof qızartması</h4><p class="ingredients">Yağda qızardılmış kartof</p><span class="price">1,50 AZN</span></div>
+    <div class="card-stepper" data-stepper="fries" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Kartof qızartması sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Kartof qızartması seçimə əlavə et">+</button>
+    </div>
+  </div></article></div></section>
+<section class="menu-group" id="drinks" data-group="drink" hidden><h3>İçkilər</h3><div class="items"><article class="product" data-id="cola" data-price="80">
+  <div class="product-photo"><img src="assets/cola.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Coca Cola 0.3 l</h4><p class="ingredients">Qazlı kola içkisi</p><span class="price">0,80 AZN</span></div>
+    <div class="card-stepper" data-stepper="cola" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Coca Cola 0.3 l sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Coca Cola 0.3 l seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="fanta" data-price="80">
+  <div class="product-photo"><img src="assets/fanta.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Fanta 0.3 l</h4><p class="ingredients">Portağal dadlı qazlı içki</p><span class="price">0,80 AZN</span></div>
+    <div class="card-stepper" data-stepper="fanta" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Fanta 0.3 l sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Fanta 0.3 l seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="ayran" data-price="60">
+  <div class="product-photo"><img src="assets/ayran.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Ayran</h4><p class="ingredients">Qatıq əsaslı sərin içki</p><span class="price">0,60 AZN</span></div>
+    <div class="card-stepper" data-stepper="ayran" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Ayran sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Ayran seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="cola-cup" data-price="70">
+  <div class="product-photo"><img src="assets/cola-cup.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Coca Cola 1 stəkan</h4><p class="ingredients">Qazlı kola içkisi</p><span class="price">0,70 AZN</span></div>
+    <div class="card-stepper" data-stepper="cola-cup" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Coca Cola 1 stəkan sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Coca Cola 1 stəkan seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="fanta-cup" data-price="70">
+  <div class="product-photo"><img src="assets/fanta-cup.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Fanta 1 stəkan</h4><p class="ingredients">Portağal dadlı qazlı içki</p><span class="price">0,70 AZN</span></div>
+    <div class="card-stepper" data-stepper="fanta-cup" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Fanta 1 stəkan sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Fanta 1 stəkan seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="water" data-price="60">
+  <div class="product-photo"><img src="assets/water.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Su 0.5 l</h4><p class="ingredients">İçməli su</p><span class="price">0,60 AZN</span></div>
+    <div class="card-stepper" data-stepper="water" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Su 0.5 l sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Su 0.5 l seçimə əlavə et">+</button>
+    </div>
+  </div></article>
+<article class="product" data-id="tea" data-price="50"><div class="product-photo"><img src="assets/tea.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="product-info"><div><h4>Çay 1 stəkan</h4><p class="ingredients">Dəmlənmiş çay</p><span class="price">0,50 AZN</span></div>
+    <div class="card-stepper" data-stepper="tea" hidden>
+      <button type="button" class="square step-down" data-menu-change="-1" aria-label="Çay 1 stəkan sayını azalt" hidden>−</button>
+      <span class="product-count" hidden></span>
+      <button type="button" class="square step-up" data-menu-change="1" aria-label="Çay 1 stəkan seçimə əlavə et">+</button>
+    </div>
+  </div></article></div></section></div>
+    </section>
+
+    <section id="unvan" class="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-inner">
+        <div>
+          <h2 id="visit-title">Kijəbə qəsəbəsi</h2>
+          <address>Agah Tədris Kurslarının birinci mərtəbəsi</address>
+        </div>
+        <div class="visit-contact">
+          <a class="visit-phone" href="tel:+994515621460">051 562 14 60</a>
+          <div class="visit-actions">
+            <a class="button mustard" href="tel:+994515621460">Zəng et</a>
+            <a class="button ghost" href="https://wa.me/994515621460" target="_blank" rel="noopener">WhatsApp-da yaz</a>
+            <a class="button ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Kij%C9%99b%C9%99%20Agah%20T%C9%99dris%20Kurslar%C4%B1" target="_blank" rel="noopener">Xəritədə aç</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <img src="assets/brand-white.jpg" alt="" width="1003" height="665">
+      <p>Bol Dönər, Kijəbə. Qiymətlər manatla göstərilib.</p>
+    </div>
+  </footer>
+
+  <div class="selection-dock" id="selection-dock" hidden>
+    <button type="button" class="button" id="open-dock-cart" aria-controls="cart">
+      <span>Seçimim <span id="dock-count"></span></span><strong id="dock-total"></strong>
+    </button>
+  </div>
+
+  <dialog id="cart" aria-labelledby="cart-title">
+    <div class="cart-head">
+      <div><h2 id="cart-title">Seçimim</h2><p id="cart-summary-count"></p></div>
+      <form method="dialog"><button class="square" aria-label="Seçimi bağla" autofocus>×</button></form>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-summary">
+      <div class="total"><span>Yekun məbləğ</span><strong id="cart-total">0,00 AZN</strong></div>
+      <button class="button yellow" id="waiter-note" type="button" hidden>Sifarişi göstər</button>
+    </div>
+  </dialog>
+  <dialog id="receipt" aria-label="Ofisiant üçün sifariş">
+    <div class="receipt-toolbar"><form method="dialog"><button class="button">Seçimə qayıt</button></form>
+      <a class="button yellow" id="save-receipt" download="Bol-Doner-sifaris.png">Şəkli saxla</a></div>
+    <img id="receipt-image" alt="">
+    <a class="receipt-contact" id="send-order" target="_blank" rel="noopener">WhatsApp-da paylaş<span>051 562 14 60</span></a>
+  </dialog>
+  <p id="status" class="sr-only" role="status"></p>
+</body>
+</html>
