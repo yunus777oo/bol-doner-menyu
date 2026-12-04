@@ -206,7 +206,7 @@ waiterNote.addEventListener("click", () => {
     ctx.textAlign = align;
     ctx.fillText(value, x, y, width);
   }
-  label("BOL DÖNƏR", 48, 56, "800 33px Archivo, Arial", "#f2b320");
+  label("BOL DÖNƏR", 48, 56, "800 33px Archivo, Arial", "#ffffff");
   label("Sifariş", 48, 133, "900 70px Archivo, Arial", "#ffffff");
   let y = 165;
   let total = 0;
@@ -215,18 +215,18 @@ waiterNote.addEventListener("click", () => {
     const qty = cart.get(product.id);
     const subtotal = qty * product.price;
     total += subtotal;
-    label(qty + " × " + product.name, 48, y + 66, "800 54px Archivo, Arial", "#3a1e14");
-    label(money(product.price) + " / ədəd", 48, y + 116, "35px Archivo, Arial", "#6f5b50");
-    label(money(subtotal), 912, y + 116, "800 40px Archivo, Arial", "#3a1e14", "right");
+    label(qty + " × " + product.name, 48, y + 66, "800 54px Archivo, Arial", "#1e1e1e");
+    label(money(product.price) + " / ədəd", 48, y + 116, "35px Archivo, Arial", "#5e5e5e");
+    label(money(subtotal), 912, y + 116, "800 40px Archivo, Arial", "#1e1e1e", "right");
     lines.push(qty + " × " + product.name + " — " + money(subtotal));
     y += 140;
-    ctx.fillStyle = "#e7dccb";
+    ctx.fillStyle = "#e3e3e3";
     ctx.fillRect(48, y - 1, 864, 2);
   }
-  label("Yekun", 48, y + 101, "800 54px Archivo, Arial", "#3a1e14");
+  label("Yekun", 48, y + 101, "800 54px Archivo, Arial", "#1e1e1e");
   label(money(total), 912, y + 101, "900 64px Archivo, Arial", "#b3201a", "right", 630);
-  label("WhatsApp", 48, y + 209, "32px Archivo, Arial", "#6f5b50");
-  label("051 562 14 60", 48, y + 260, "800 45px Archivo, Arial", "#3a1e14");
+  label("WhatsApp", 48, y + 209, "32px Archivo, Arial", "#5e5e5e");
+  label("051 562 14 60", 48, y + 260, "800 45px Archivo, Arial", "#1e1e1e");
   lines.push("Yekun: " + money(total));
   const png = canvas.toDataURL("image/png");
   const image = document.querySelector("#receipt-image");
